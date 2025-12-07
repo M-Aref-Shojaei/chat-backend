@@ -1,0 +1,16 @@
+__pycache__
+.pytest_cache
+.mypy_cache
+.venv
+venv
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.DS_Store
+.git
+.gitignore
+Pipfile
+Pipfile.lock
+tests
